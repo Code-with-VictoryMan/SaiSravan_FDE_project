@@ -6,7 +6,7 @@
 **Section:** Sec-2  
 
 ## Deliverables
-- `250200330_SaiSravan_Sec2_FDE_project.ipynb` — Complete ETL pipeline notebook (Extraction, Transformation, and Supabase `APPEND` Loading + Verification)
+- `250200330_SaiSravan_Sec2_FDE_project.ipynb` — Complete ETL pipeline notebook 
 - `250200330_SaiSravan_Sec2_FDE_project.pptx` — PowerPoint presentation
 - `250200330_SaiSravan_Sec2_FDE_project.pptx.pdf` — Exported PDF presentation
 
