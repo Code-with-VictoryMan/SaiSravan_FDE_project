@@ -5,7 +5,7 @@
 **PRN:** 250200330  
 **Section:** Sec-2  
 
-## Deliverables
+## Files
 - `250200330_SaiSravan_Sec2_FDE_project.ipynb` — Complete ETL pipeline notebook 
 - `250200330_SaiSravan_Sec2_FDE_project.pptx` — PowerPoint presentation
 - `250200330_SaiSravan_Sec2_FDE_project.pptx.pdf` — Exported PDF presentation
